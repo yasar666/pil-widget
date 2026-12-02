@@ -3,24 +3,31 @@
     android:id="@+id/root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#CC1E1E1E"
-    android:gravity="center"
-    android:orientation="vertical"
-    android:padding="12dp">
-    <TextView
-        android:id="@+id/percent"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="100%"
-        android:textColor="#66BB6A"
-        android:textSize="30sp"
-        android:textStyle="bold" />
-    <ProgressBar
-        android:id="@+id/bar"
-        style="?android:attr/progressBarStyleHorizontal"
+    android:orientation="vertical">
+    <LinearLayout
+        android:id="@+id/frame"
         android:layout_width="match_parent"
-        android:layout_height="6dp"
-        android:layout_marginTop="6dp"
-        android:max="100"
-        android:progress="100" />
+        android:layout_height="match_parent"
+        android:background="#CC1E1E1E"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingLeft="6dp"
+        android:paddingRight="6dp">
+        <TextView
+            android:id="@+id/percent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="100%"
+            android:textColor="#66BB6A"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+        <ProgressBar
+            android:id="@+id/bar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="6dp"
+            android:layout_marginTop="4dp"
+            android:max="100"
+            android:progress="100" />
+    </LinearLayout>
 </LinearLayout>
